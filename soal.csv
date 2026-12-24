@@ -1,0 +1,126 @@
+id,jenjang,domain,tipe,pertanyaan,pilihan,jawaban,level,pembahasan
+T01,TK,bahasa,pilihan,Bunyi awal kata bola?,b|m|s,b,1,
+T02,TK,bahasa,pilihan,Bunyi awal kata mata?,p|m|t,m,1,
+T03,TK,bahasa,pilihan,Bunyi awal kata sapi?,s|k|d,s,1,
+T04,TK,bahasa,pilihan,Berapa tepukan untuk kata buku?,1|2|3,2,1,
+T05,TK,bahasa,pilihan,Berapa tepukan untuk kata kelapa?,2|3|4,3,2,
+T06,TK,bahasa,pilihan,Mana yang berbunyi akhir sama dengan batu?,sapu|meja|ikan,sapu,2,
+T07,TK,bahasa,pilihan,Mana huruf A?,A|V|H,A,1,
+T08,TK,bahasa,pilihan,Mana yang bisa terbang?,🐦|🐟|🐄,🐦,1,
+T09,TK,bahasa,lisan,Ceritakan gambar anak sedang menyiram bunga,,observasi,2,
+T10,TK,bahasa,urutan,Urutkan: tanam biji; tumbuh tunas; berbunga,,tanam-tunas-bunga,2,
+T11,TK,angka,pilihan,Ada berapa apel? 🍎🍎🍎,2|3|4,3,1,
+T12,TK,angka,pilihan,Ada berapa bintang? ⭐⭐⭐⭐⭐,4|5|6,5,1,
+T13,TK,angka,pilihan,Mana yang lebih banyak?,🐟🐟|🐟🐟🐟🐟,🐟🐟🐟🐟,1,
+T14,TK,angka,pilihan,Angka setelah 6?,5|7|8,7,2,
+T15,TK,angka,pilihan,Satu balon ditambah dua balon jadi?,2|3|4,3,2,
+T16,TK,angka,pilihan,Empat kue dimakan satu. Sisa?,2|3|4,3,2,
+T17,TK,pola,pilihan,🔴🔵🔴🔵 lalu?,🔴|🟢|🟡,🔴,1,
+T18,TK,pola,pilihan,⭐⭐🌙⭐⭐ lalu?,⭐|🌙|☀️,🌙,2,
+T19,TK,bentuk,pilihan,Mana yang lingkaran?,⚪|🔺|🟥,⚪,1,
+T20,TK,bentuk,pilihan,Segitiga punya berapa sisi?,2|3|4,3,2,
+T21,TK,ukuran,pilihan,Mana yang lebih berat?,🐘|🐁,🐘,1,
+T22,TK,logika,pilihan,Mana yang berbeda?,🍎|🍌|🚗,🚗,1,
+T23,TK,logika,pilihan,Sarung tangan dipakai di?,tangan|kaki|kepala,tangan,1,
+T24,TK,sosial,pilihan,Teman menangis. Kamu sebaiknya?,menghibur|mengejek|pergi,menghibur,1,
+T25,TK,sosial,pilihan,Ingin meminjam mainan. Kamu?,meminta izin|merebut|menangis,meminta izin,1,
+T26,TK,eksekutif,gerak,Menari lalu diam saat musik berhenti,,observasi,1,
+T27,TK,eksekutif,lisan,Jawab kebalikannya: besar,,kecil,2,
+T28,TK,eksekutif,lisan,Ulangi: sendok; topi; bola,,sendok-topi-bola,2,
+T29,TK,eksekutif,gerak,Sentuh hidung lalu tepuk dua kali,,observasi,2,
+T30,TK,motorik,praktik,Tiru gambar garis tegak dan datar,,observasi,1,
+T31,TK,motorik,praktik,Tiru gambar lingkaran,,observasi,1,
+T32,TK,motorik,praktik,Gunting mengikuti garis lurus,,observasi,2,
+T33,TK,motorik,praktik,Ronce 6 manik sesuai pola,,observasi,2,
+T34,TK,motorik,gerak,Berdiri satu kaki beberapa detik,,observasi,1,
+T35,TK,mandiri,praktik,Rapikan mainan sesuai tempatnya,,observasi,1,
+S01,SD1,membaca,pilihan,Gabungkan m + a,ma|am|na,ma,1,
+S02,SD1,membaca,isian,Gabungkan bo + la,,bola,1,
+S03,SD1,membaca,pilihan,Gambar 🐄 dibaca?,sapi|sapu|padi,sapi,1,
+S04,SD1,membaca,pilihan,Lengkapi: bu-__ (📕),ku|lu|mi,ku,1,
+S05,SD1,membaca,pilihan,Ibu beli buku. Siapa yang beli?,Ibu|Ayah|Adik,Ibu,1,
+S06,SD1,membaca,pilihan,Ibu beli buku. Apa yang dibeli?,buku|bola|baju,buku,1,
+S07,SD2,membaca,isian,Susun: mah-ru,,rumah,2,
+S08,SD2,membaca,pilihan,Lengkapi: bu-__ (🌸),nga|na|ga,nga,2,
+S09,SD2,membaca,pilihan,Lawan kata tinggi?,rendah|besar|jauh,rendah,2,
+S10,SD2,membaca,pilihan,Rani lupa payung saat hujan. Bajunya jadi?,basah|kering|baru,basah,2,
+S11,SD2,membaca,pilihan,Beni menyiram tanaman tiap pagi. Kapan Beni menyiram?,pagi|siang|malam,pagi,1,
+S12,SD2,membaca,lisan,Ceritakan ulang cerita: awal; tengah; akhir,,observasi,3,
+S13,SD1,menulis,isian,Tulis huruf awal gambar ⚽ (bola),,b,1,
+S14,SD1,menulis,dikte,Tulis: mata,,mata,1,
+S15,SD1,menulis,dikte,Tulis: Ini bola.,,Ini bola.,2,
+S16,SD2,menulis,pilihan,Penulisan yang benar?,Saya tinggal di Bogor.|saya tinggal di bogor.|Saya tinggal di bogor,Saya tinggal di Bogor.,2,
+S17,SD2,menulis,urutan,Susun: membaca / Adi / buku,,Adi membaca buku,2,
+S18,SD2,menulis,pilihan,Tanda di akhir kalimat tanya?,.|?|!,?,1,
+S19,SD2,menulis,karya,Tulis 3 kalimat tentang keluargamu,,observasi,3,
+S20,SD2,menulis,karya,Tulis cerita dari 3 gambar berurutan,,observasi,3,
+S21,SD1,bilangan,isian,3 + 4 = ...,,7,1,
+S22,SD1,bilangan,isian,9 - 5 = ...,,4,1,
+S23,SD1,bilangan,isian,8 + 5 = ...,,13,2,
+S24,SD1,bilangan,isian,14 - 6 = ...,,8,2,
+S25,SD1,bilangan,isian,8 + 7 = ...,,15,2,
+S26,SD1,bilangan,pilihan,Mana yang lebih besar?,12|21,21,1,
+S27,SD2,bilangan,isian,34 = ... puluhan 4 satuan,,3,1,
+S28,SD2,bilangan,isian,27 + 15 = ...,,42,2,
+S29,SD2,bilangan,isian,43 - 18 = ...,,25,3,
+S30,SD2,bilangan,urutan,Urutkan dari terkecil: 56; 19; 65; 40,,19-40-56-65,2,
+S31,SD2,aljabar,isian,7 + 3 = ... + 5,,5,3,
+S32,SD1,aljabar,isian,2; 4; 6; ...,,8,1,
+S33,SD2,aljabar,isian,35; 30; 25; ...,,20,2,
+S34,SD2,pecahan,isian,Setengah dari 8 kelereng = ...,,4,2,
+S35,SD2,pecahan,isian,Seperempat dari 12 kue = ...,,3,3,
+S36,SD1,geometri,pilihan,Benda berbentuk bola?,kelereng|dadu|buku,kelereng,1,
+S37,SD2,geometri,pilihan,Segi empat punya berapa sisi?,3|4|5,4,1,
+S38,SD1,pengukuran,pilihan,Mana yang lebih lama?,tidur malam|mencuci tangan,tidur malam,1,
+S39,SD1,pengukuran,praktik,Ukur panjang meja dengan jengkal,,observasi,2,
+S40,SD2,data,isian,Turus apel //// dan jeruk //. Selisihnya?,,2,2,
+S41,SD1,cerita,isian,Dina punya 6 permen lalu diberi 3. Jumlahnya?,,9,1,
+S42,SD2,cerita,isian,Ada 25 burung. 9 terbang. Sisanya?,,16,2,
+S43,SD2,cerita,isian,Budi punya 18 stiker dan Sari 25. Selisihnya?,,7,3,
+S44,SD2,cerita,isian,Uang 20 ribu dibelikan buku 12 ribu. Kembalian (ribu)?,,8,2,
+S45,SD2,penalaran,lisan,Jelaskan caramu menghitung 9 + 6,,observasi,3,
+H01,TK,bahasa,pilihan,Mana yang bunyi awalnya sama dengan buku?,bola|sapu|meja,bola,4,Buku dan bola diawali bunyi b
+H02,TK,bahasa,pilihan,Kata bola: ganti bo dengan pa. Jadi?,pala|paku|pola,pala,4,pa lalu la
+H03,TK,bahasa,pilihan,Kata mana yang tepukannya paling banyak?,semangka|roti|tas,semangka,4,se-mang-ka ada tiga
+H04,TK,pola,pilihan,🔴🔴🔵🔴🔴🔵🔴 lalu?,🔴|🔵,🔴,4,Pola: merah merah biru
+H05,TK,pola,pilihan,🍎🍌🍌🍎🍌🍌🍎 lalu?,🍎|🍌,🍌,4,Pola: apel pisang pisang
+H06,TK,angka,pilihan,Ada 5 bebek. 2 pergi lalu 1 datang. Sekarang?,3|4|5,4,4,5 jadi 3 lalu jadi 4
+H07,TK,angka,pilihan,Angka di antara 7 dan 9?,6|8|10,8,4,Urutannya 7 8 9
+H08,TK,angka,pilihan,6 kue dibagi sama untuk 2 anak. Tiap anak?,2|3|4,3,4,Bagikan satu-satu
+H09,TK,logika,pilihan,Gajah lebih besar dari kucing. Kucing lebih besar dari semut. Paling kecil?,gajah|kucing|semut,semut,4,Urutkan dari besar ke kecil
+H10,TK,logika,pilihan,Beni lebih tinggi dari Ani. Ani lebih tinggi dari Caca. Paling tinggi?,Beni|Ani|Caca,Beni,4,Beni di atas Ani dan Caca
+H11,TK,eksekutif,pilihan,Aturan terbalik: lihat ☀️ pilih?,siang|malam,malam,4,Matahari dijawab malam
+H12,TK,eksekutif,lisan,Sebut mundur dari 5,,5-4-3-2-1,4,Gunakan jari bila perlu
+H13,TK,eksekutif,lisan,Sebut terbalik: dua lalu tujuh,,tujuh-dua,4,Yang terakhir disebut dulu
+H14,TK,sosial,pilihan,Kamu dan teman ingin ayunan yang sama. Kamu?,bergantian|merebut|menangis,bergantian,4,Semua dapat giliran
+H15,TK,bahasa,lisan,Mengapa kita memakai payung saat hujan?,,observasi,4,Anak memberi alasan
+B01,SD2,membaca,pilihan,Halaman basah dan daun meneteskan air. Apa yang mungkin terjadi?,hujan|kemarau|gempa,hujan,4,Basah dan menetes adalah petunjuk
+B02,SD2,membaca,pilihan,Dito memakai jaket tebal dan minum cokelat hangat. Udaranya?,dingin|panas|gerah,dingin,4,Jaket dan minuman hangat
+B03,SD2,membaca,pilihan,Sinta bangun kesiangan lalu berlari ke sekolah. Mengapa berlari?,takut terlambat|ingin tidur|sedang libur,takut terlambat,4,Hubungkan sebab dan akibat
+B04,SD2,membaca,pilihan,Pak Tani memanen padi yang ia tanam. Apa yang terjadi lebih dulu?,menanam|memanen|memasak,menanam,4,Tanam dulu baru panen
+B05,SD2,membaca,pilihan,Kucingku Moli berbulu putih dan suka tidur. Judul yang cocok?,Kucingku Moli|Pergi ke Pasar|Hari Hujan,Kucingku Moli,4,Judul mengikuti isi utama
+B06,SD1,membaca,isian,Susun: ta-re-ke,,kereta,4,ke-re-ta
+B07,SD1,menulis,urutan,Susun: pergi / Ibu / pasar / ke,,Ibu pergi ke pasar,4,Siapa lalu melakukan apa lalu ke mana
+B08,SD2,membaca,pilihan,... Ayah pulang? Pukul lima.,Kapan|Siapa|Di mana,Kapan,4,Jawabannya waktu
+B09,SD2,menulis,isian,Perbaiki: rina pergi ke bandung,,Rina pergi ke Bandung.,4,Nama orang dan kota berhuruf kapital
+B10,SD2,menulis,karya,Buat akhir cerita yang berbeda dari cerita yang dibacakan,,observasi,4,Nilai urutan dan alasan
+M01,SD2,bilangan,isian,17 + 26 + 3 = ...,,46,4,17 + 3 = 20 lalu tambah 26
+M02,SD2,bilangan,isian,100 - 37 = ...,,63,4,100 - 30 = 70 lalu kurang 7
+M03,SD2,aljabar,isian,... - 8 = 15,,23,4,15 + 8
+M04,SD2,aljabar,isian,25 + ... = 60,,35,4,60 - 25
+M05,SD2,penalaran,isian,Puluhanku 7. Satuanku 2 kurang dari puluhanku. Aku?,,75,4,7 - 2 = 5
+M06,SD2,penalaran,isian,Aku di antara 40 dan 50 dengan satuan 8. Aku?,,48,4,Puluhannya 4
+M07,SD2,pola,isian,3; 6; 9; 12; ...,,15,4,Tambah 3
+M08,SD2,pola,isian,1; 2; 4; 7; 11; ...,,16,4,Tambahnya 1 2 3 4 lalu 5
+M09,SD2,cerita,isian,Rina punya 24 kelereng. Ia memberi 9 lalu mendapat 15. Sekarang?,,30,4,24 - 9 = 15 lalu + 15
+M10,SD2,cerita,isian,3 kotak berisi masing-masing 4 pensil. Semuanya?,,12,4,4 + 4 + 4
+M11,SD2,cerita,isian,Ani punya 12 buku. Itu 5 lebih banyak dari Beni. Buku Beni?,,7,4,Beni lebih sedikit: 12 - 5
+M12,SD2,cerita,isian,Uang 50 ribu untuk 2 buku seharga 18 ribu per buku. Sisa (ribu)?,,14,4,18 + 18 = 36 lalu 50 - 36
+M13,SD2,pecahan,isian,Ambil setengah dari 20 lalu kurangi 4,,6,4,10 - 4
+M14,SD2,penalaran,pilihan,Mana yang salah?,8+9=17|15-7=9|6+6=12,15-7=9,4,15 - 7 = 8
+M15,SD2,data,isian,Apel 7; jeruk 4; mangga 9. Selisih terbanyak dan tersedikit?,,5,4,9 - 4
+M16,SD2,penalaran,isian,1 semangka = 2 nanas dan 1 nanas = 3 jeruk. 1 semangka = ... jeruk,,6,4,3 + 3
+M17,SD2,geometri,pilihan,Persegi dipotong dari sudut ke sudut seberang menjadi?,2 segitiga|2 lingkaran|4 persegi,2 segitiga,4,Coba lipat kertas
+M18,SD2,pengukuran,isian,Mulai belajar pukul 7 selama 2 jam. Selesai pukul?,,9,4,7 + 2
+M19,SD2,penalaran,lisan,Tunjukkan dua cara menghitung 38 + 27,,observasi,4,Hasilnya 65 dengan cara apa pun
+M20,SD2,cerita,karya,Buat soal cerita yang jawabannya 15,,observasi,4,Cek apakah cerita dan hitungan cocok
