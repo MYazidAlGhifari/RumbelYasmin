@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Calistung TK dan SD</title>
-<meta name="claude:search" content="Website latihan baca, tulis, dan hitung untuk anak TK dan SD kelas 1-2. Anak memilih peta level dan menjawab satu soal per layar dengan suara. Ada Pojok Pendamping untuk guru atau orang tua.">
+<title>Rumah Belajar Yasmin</title>
+<meta name="claude:search" content="Website belajar Rumah Belajar Yasmin, dengan animasi pembuka bergambar bunga melati. Latihan baca, tulis, dan hitung untuk anak TK dan SD kelas 1-2. Anak memilih peta level dan menjawab satu soal per layar dengan suara. Ada Pojok Pendamping untuk guru atau orang tua.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,7 +13,14 @@
   <span id="profil"></span>
   <button id="pendamping" class="polos" title="Tahan 3 detik">👩‍🏫 Tahan 3 detik</button>
 </header>
+<section id="sapaan" hidden>
+  <h1 class="sr">Rumah Belajar Yasmin</h1>
+  <div id="animasi" aria-hidden="true"></div>
+  <p>Selamat datang di <b>Rumah Belajar Yasmin</b>. Di sini anak TK dan SD kelas 1–2 berlatih membaca, menulis, dan berhitung sambil bermain, sedikit demi sedikit.</p>
+  <button id="ayo" class="hijau">Ayo mulai belajar 🚀</button>
+</section>
 <main id="layar">Memuat soal…</main>
 <script src="app.js"></script>
+<script src="hero.js"></script>
 </body>
 </html>

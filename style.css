@@ -43,3 +43,35 @@ dialog{border:2px solid var(--garis);border-radius:18px;background:var(--latar);
 dialog::backdrop{background:rgba(31,41,55,.5)}
 body{-webkit-user-select:none;user-select:none}
 input,textarea{-webkit-user-select:text;user-select:text}
+
+/* sapaan */
+#sapaan{max-width:760px;margin:auto;padding:0 16px;text-align:center}
+#animasi{aspect-ratio:4/3;border-radius:24px;overflow:hidden;box-shadow:0 8px 24px rgba(31,41,55,.12)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#ayo{font-size:22px}
+/* animasi pilihan; memakai translate/scale/rotate supaya posisi titik level tidak bergeser */
+button{box-shadow:0 5px 0 rgba(31,41,55,.18);transition:scale .15s,translate .15s}
+button:not(:disabled):hover{translate:0 -3px}
+button:not(:disabled):active{scale:.92;translate:0 4px;box-shadow:none}
+.kisi button,.pilihan button,.baris button{animation:lompat-masuk .5s cubic-bezier(.3,1.6,.5,1) backwards}
+:is(.kisi,.pilihan,.baris) button:nth-child(2){animation-delay:.08s}
+:is(.kisi,.pilihan,.baris) button:nth-child(3){animation-delay:.16s}
+:is(.kisi,.pilihan,.baris) button:nth-child(n+4){animation-delay:.24s}
+.kisi button,.pilihan button{color:var(--teks);border-color:transparent;border-radius:26px}
+.kisi button:nth-child(4n+1),.pilihan button:nth-child(4n+1){background:#FBCFE8}
+.kisi button:nth-child(4n+2),.pilihan button:nth-child(4n+2){background:#FDE68A}
+.kisi button:nth-child(4n+3),.pilihan button:nth-child(4n+3){background:#BBF7D0}
+.kisi button:nth-child(4n+4),.pilihan button:nth-child(4n+4){background:#BFDBFE}
+.pilihan button.benar{background:var(--hijau);color:#fff;opacity:1;animation:girang .6s 2}
+.pilihan button.goyang{animation:goyang .5s}
+.ikon{animation:melayang 2.4s ease-in-out infinite}
+.kisi button:nth-child(even) .ikon{animation-delay:-1.2s}
+.gambar{animation:melayang 3s ease-in-out infinite}
+.titik:not(:disabled){animation:girang 1.8s ease-in-out infinite}
+.konfeti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9}
+.konfeti span{position:absolute;top:-40px;font-size:30px;animation:jatuh 1.6s ease-in forwards}
+@keyframes lompat-masuk{from{opacity:0;scale:.3}}
+@keyframes melayang{50%{translate:0 -7px}}
+@keyframes girang{30%{scale:1.12;rotate:-4deg}60%{scale:1.06;rotate:4deg}}
+@keyframes goyang{25%{translate:-9px 0}50%{translate:9px 0}75%{translate:-5px 0}}
+@keyframes jatuh{to{translate:0 105vh;rotate:360deg}}

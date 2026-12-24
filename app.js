@@ -67,7 +67,18 @@ function el(tag, attr = {}, ...anak){
   return n;
 }
 const tombol = (teks, aksi, kelas = '') => el('button', {class:kelas, onclick:aksi}, teks);
-const tampil = (...isi) => { layar.replaceChildren(...isi.filter(Boolean)); scrollTo(0,0); };
+const sapaan = ada => { $('#sapaan').hidden = !ada; dispatchEvent(new Event('sapaan')); };
+const tampil = (...isi) => { sapaan(false); layar.replaceChildren(...isi.filter(Boolean)); scrollTo(0,0); };
+$('#ayo').onclick = () => layar.scrollIntoView({behavior:'smooth'});
+
+/* hujan bintang dan bunga saat jawaban benar */
+function rayakan(){
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const wadah = el('div', {class:'konfeti', 'aria-hidden':'true'});
+  for (let i = 0; i < 24; i++) wadah.append(el('span', {style:`left:${Math.random()*96}%;animation-delay:${Math.random()*.4}s`},
+    ['⭐','🌸','🎈','✨','🦋'][i % 5]));
+  document.body.append(wadah); setTimeout(() => wadah.remove(), 2200);
+}
 const acak = a => { a = [...a]; for (let i = a.length-1; i > 0; i--) { const j = Math.floor(Math.random()*(i+1)); [a[i],a[j]] = [a[j],a[i]]; } return a; };
 const jenjangSoal = (s, j) => s.jenjang.startsWith(j);
 const soalPeta = (j, p) => SOAL.filter(s => jenjangSoal(s, j) && PETA[p][j].includes(s.domain));
@@ -86,6 +97,9 @@ function terbuka(d, j, p, lv){
 
 /* ---------- beranda: model A, peta petualangan ---------- */
 function beranda(){
+  menuBeranda(); sapaan(true);
+}
+function menuBeranda(){
   sesi = null; speechSynthesis?.cancel();
   $('#profil').textContent = profil || '';
   if (!profil) return tampil(el('h1', {}, 'Pilih temanmu'),
@@ -155,6 +169,7 @@ function tanyakan(){
   }
   function periksa(benar){
     if (sudah) return;
+    if (benar) rayakan();
     if (benar) return akhiri(salah === 0, '✅ Hebat, kamu sudah berusaha!');
     salah++;
     if (salah >= 2) return akhiri(false, `🌱 Tidak apa-apa. Jawabannya: ${s.jawaban}`);
@@ -166,7 +181,7 @@ function tanyakan(){
     const bergambar = /\p{Extended_Pictographic}/u.test(s.pilihan);
     const kotak = el('div', {class:'pilihan'});
     acak(s.pilihan.split('|')).forEach(o => {
-      const b = tombol(o, () => { const ok = o === s.jawaban; if (ok) b.classList.add('benar'); else b.disabled = true; periksa(ok); }, bergambar ? 'gbr' : '');
+      const b = tombol(o, () => { const ok = o === s.jawaban; if (ok) b.classList.add('benar'); else { b.disabled = true; b.classList.add('goyang'); } periksa(ok); }, bergambar ? 'gbr' : '');
       kotak.append(b);
     });
     jawab.append(kotak);
@@ -192,7 +207,7 @@ function tanyakan(){
     isiRak(); jawab.append(susunan, rak);
   } else {                       // lisan, gerak, praktik, karya: dinilai pendamping
     if (s.tipe === 'karya') jawab.append(el('textarea', {rows:'4', 'aria-label':'Tulisan anak'}));
-    const nilai = (kode, pesan) => () => { catat(s, kode === 'M', kode); if (kode === 'M') sesi.bintang++; lanjut(); };
+    const nilai = (kode, pesan) => () => { catat(s, kode === 'M', kode); if (kode === 'M') { sesi.bintang++; rayakan(); } lanjut(); };
     jawab.append(el('div', {class:'pesan'},
       el('p', {}, s.tipe === 'gerak' ? '🤸 Ayo lakukan tanpa melihat layar.' : '👩‍🏫 Kerjakan bersama pendamping.'),
       s.jawaban !== 'observasi' ? el('details', {}, el('summary', {}, 'Jawaban untuk pendamping'), s.jawaban) : null,
@@ -209,6 +224,7 @@ function tanyakan(){
 
 function selesai(){
   const {j, p, bintang} = sesi;
+  if (bintang) rayakan();
   tampil(el('h1', {}, 'Selesai!'), el('div', {class:'gambar'}, '⭐'.repeat(bintang) || '🌱'),
     el('p', {class:'tanya'}, 'Kamu sudah berusaha. Sekarang berdiri, regangkan badan, dan minum.'),
     el('div', {class:'baris'}, tombol('Kembali ke peta 🗺️', () => peta(j, p))));
